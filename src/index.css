@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 200 100% 3%;
+    --foreground: 180 100% 97%;
+
+    --card: 200 50% 8%;
+    --card-foreground: 180 100% 97%;
+
+    --popover: 200 50% 8%;
+    --popover-foreground: 180 100% 97%;
+
+    --primary: 174 100% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 199 91% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 200 30% 15%;
+    --muted-foreground: 180 20% 65%;
+
+    --accent: 174 100% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 30% 18%;
+    --input: 200 30% 18%;
+    --ring: 174 100% 50%;
+
+    --radius: 1rem;
+    
+    /* Telegram button color */
+    --telegram: 199 91% 60%;
+    
+    /* Navigation color */
+    --nav-bg: 174 100% 29%;
+    
+    /* Glassmorphism */
+    --glass-bg: 200 50% 8% / 0.6;
+    --glass-border: 174 100% 50% / 0.3;
+    
+    /* Glows and gradients */
+    --glow-cyan: 174 100% 50%;
+    --glow-teal: 174 100% 35%;
+    --gradient-primary: linear-gradient(135deg, hsl(174 100% 29%), hsl(199 91% 60%));
+    --gradient-glow: linear-gradient(135deg, hsl(174 100% 50% / 0.2), hsl(199 91% 60% / 0.2));
+    
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(174 100% 50% / 0.4);
+    --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.5);
+    
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
